@@ -6,6 +6,8 @@ labels: customer-delivery
 assignees: ""
 ---
 
+> **Do not post personal or confidential data** (names, emails, addresses, payment details, passwords, keys, private files). This issue is public.
+
 ## Public-safe project name
 
 ## Requested pack
