@@ -1,31 +1,13 @@
-# World Forge Checkout Options
+# World Forge order enquiries
 
-## Current Checkout Status
+## Before you enquire
 
-Status: Manual checkout / operator-confirmed payment link required.
+Sign in to GitHub to ask about a Starter or Pro Pack. Your enquiry is public. Include only a public project name and your pack choice.
 
-## Preferred Live Option
+Do not post contact details, private briefs, passwords or payment information.
 
-Use one of:
+[Open a public enquiry on GitHub](https://github.com/sowltech/world-forge-demo/issues/new?template=customer_delivery_request.md)
 
-- Stripe Payment Link
-- Payhip product page
-- Gumroad product page
-- Ko-fi commission page
-- manual invoice
+## What happens next
 
-## Required Public Button Text
-
-- Order World Forge Starter Pack
-- Request Custom World Bible
-- Book Starter Pack
-
-## Required Safety Rule
-
-Do not place secret keys, private API tokens, dashboard links, customer private data, or private repo paths in this file.
-
-## Placeholder
-
-Until a live checkout URL is approved, use:
-
-`[Operator to insert approved public contact or checkout link]`
+An enquiry is not an order or a payment. We confirm availability, price and delivery timing before payment.
