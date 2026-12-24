@@ -1,5 +1,7 @@
 # World Forge Customer Brief
 
+> **Do not post personal or confidential data in public places** (issues, PRs, comments). Share this brief only through the private delivery channel you were given, and leave out payment details, passwords and keys.
+
 ## 1. Project Name
 
 ## 2. What are you creating?

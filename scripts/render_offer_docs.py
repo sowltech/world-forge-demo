@@ -31,6 +31,9 @@ def render(name: str) -> str:
             continue
         if line.startswith("## "):
             body.append(f"<h2>{escape(line[3:])}</h2>")
+        elif line.startswith("> **") and "**" in line[4:]:
+            heading, _, rest = line[4:].partition("**")
+            body.append(f"<blockquote><strong>{escape(heading)}</strong>{escape(rest)}</blockquote>")
         elif line == f"[Open a public enquiry on GitHub]({ENQUIRY})":
             body.append(f'<p><a class="button primary" href="{ENQUIRY}">Open a public enquiry on GitHub</a></p>')
         elif line.startswith("#") or "](" in line:
