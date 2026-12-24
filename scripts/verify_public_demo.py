@@ -4,6 +4,8 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
+from render_offer_docs import DOCUMENTS, render
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SLASH = chr(47)
@@ -113,10 +115,26 @@ def check_text_files() -> list[str]:
     return issues
 
 
+def check_offer_pages() -> list[str]:
+    issues = []
+    offer = ROOT / "offer"
+    landing = (offer / "index.html").read_text(encoding="utf-8")
+    for name in DOCUMENTS:
+        page = offer / f"{name}.html"
+        if f'href="./{page.name}"' not in landing:
+            issues.append(f"Missing link to {page.name}")
+        if not page.is_file() or page.read_text(encoding="utf-8") != render(name):
+            issues.append(f"Missing or stale {page.name}; run python3 scripts/render_offer_docs.py")
+    for issue in issues:
+        print(f"FAIL {issue}")
+    return issues
+
+
 def main() -> int:
     missing = check_required_files()
     forbidden = check_forbidden_files()
     issues = check_text_files()
+    issues.extend(check_offer_pages())
     if missing or forbidden or issues:
         return 1
     print("PASS public demo verification")
